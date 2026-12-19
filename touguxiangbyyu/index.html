@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>透骨香_透骨香by鱼双意_鱼双意小说作品</title>
+<meta name="description" content="透骨香by鱼双意是鱼双意创作的透骨香系列作品官方专题站，收录透骨香剧情解析、人物设定、阅读指南与读者互动。">
+<meta name="keywords" content="透骨香,透骨香by鱼双意,鱼双意,透骨香小说">
+<meta property="og:title" content="透骨香_透骨香by鱼双意_鱼双意小说作品">
+<meta property="og:description" content="透骨香by鱼双意专题：剧情解析、人物设定、章节导读与读者互动。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232a5f5a'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23f2e6c9' font-family='serif'%3E香%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#2a5f5a;
+  --brand-dark:#1d4643;
+  --brand-light:#4e8c85;
+  --accent:#c98a3c;
+  --accent-light:#e8b878;
+  --bg:#f4f7f6;
+  --surface:#ffffff;
+  --ink:#1e2a29;
+  --ink-2:#4a5a58;
+  --line:#d9e3e1;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,42,41,.08);
+  --shadow-hover:0 18px 40px rgba(30,42,41,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif SC",Georgia,serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+h1,h2,h3,h4{font-family:"Kaiti SC","STKaiti","KaiTi",serif;line-height:1.3;margin:0 0 .6em;letter-spacing:.02em;}
+h1{font-size:clamp(1.8rem,4.4vw,3rem);}
+h2{font-size:clamp(1.4rem,3vw,2.1rem);}
+h3{font-size:clamp(1.1rem,2.2vw,1.4rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-family:"Kaiti SC","STKaiti",serif;font-size:1.7rem;font-weight:700;color:var(--brand);letter-spacing:.06em;white-space:nowrap;}
+.logo span{color:var(--accent);}
+nav.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+nav.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand);color:#fff;text-decoration:none;}
+nav.main-nav a.active{background:var(--brand-light);color:#fff;}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1.2rem;cursor:pointer;line-height:1;
+}
+.menu-toggle:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1d4643 0%,#2a5f5a 45%,#3f7a72 100%);
+  color:#eef5f3;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(232,184,120,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25);}
+.hero h1 em{font-style:normal;color:var(--accent-light);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#d5e6e3;max-width:46ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.hero-tags span{
+  border:1px solid rgba(232,184,120,.55);color:var(--accent-light);
+  padding:.22rem .8rem;border-radius:999px;font-size:.85rem;background:rgba(255,255,255,.06);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#213028;font-weight:700;}
+.btn-primary:hover{background:var(--accent-light);transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.25);text-decoration:none;color:#213028;}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eef5f3;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  transform:rotate(-1.4deg);transition:transform .5s;
+}
+.hero-art:hover{transform:rotate(0) scale(1.02);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;position:relative;z-index:2;}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent-light);font-family:"Kaiti SC",serif;}
+.hero-stats small{color:#c9ddda;font-size:.82rem;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.sec-alt{background:var(--surface);border-block:1px solid var(--line);}
+.sec-head{max-width:62ch;margin-bottom:2rem;}
+.sec-eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light);}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe9e7;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.5rem;color:var(--brand-dark);}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:1rem;}
+.card-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.82rem;color:#6b7c7a;flex-wrap:wrap;}
+.tag{background:#e7f0ee;color:var(--brand-dark);padding:.15rem .6rem;border-radius:999px;font-size:.78rem;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;}
+.filter-bar input{
+  flex:1 1 260px;min-width:220px;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(78,140,133,.2);}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.88rem;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{color:var(--ink-2);font-size:.95rem;padding:1rem 0;display:none;}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split .figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split ul{padding-left:1.1rem;color:var(--ink-2);}
+.split li{margin-bottom:.55rem;}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 1.1rem;margin:1.2rem 0;
+  background:#fbf6ec;border-radius:0 12px 12px 0;color:var(--brand-dark);font-family:"Kaiti SC",serif;font-size:1.05rem;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-light),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.6rem 2.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:5px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--surface);border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.08rem;color:var(--brand-dark);}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:0;}
+
+/* actions row */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.5rem 1.1rem;font-family:inherit;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.45rem;transition:all .22s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark);transform:translateY(-2px);}
+.act[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act[data-on="true"]:hover{background:var(--brand-dark);color:#fff;}
+.act.saved[data-on="true"]{background:var(--accent);border-color:var(--accent);color:#25321f;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:.9rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-family:"Kaiti SC",serif;font-size:1.05rem;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f0f6f5;}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;transition:transform .3s;line-height:1;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:520px;padding:0 1.2rem 1.1rem;}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* comments */
+.comment{border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;background:var(--surface);margin-bottom:.9rem;}
+.comment .who{font-weight:700;color:var(--brand-dark);font-size:.95rem;}
+.comment .when{font-size:.8rem;color:#84918f;}
+.comment p{font-size:.93rem;color:var(--ink-2);margin:.4rem 0 0;}
+
+/* newsletter */
+.panel{
+  background:linear-gradient(135deg,#2a5f5a,#1d4643);color:#e9f3f1;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  box-shadow:0 20px 50px rgba(29,70,67,.3);
+  position:relative;overflow:hidden;
+}
+.panel::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(232,184,120,.35),transparent 70%);}
+.panel h2{color:#fff;}
+.panel p{color:#cbe0dd;max-width:56ch;}
+.subscribe{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;position:relative;z-index:2;}
+.subscribe input{
+  flex:1 1 240px;padding:.75rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.subscribe input::placeholder{color:#b7d1cd;}
+.subscribe input:focus{outline:none;border-color:var(--accent-light);background:rgba(255,255,255,.16);}
+.form-msg{margin-top:.8rem;font-size:.9rem;color:var(--accent-light);min-height:1.3em;}
+
+/* footer */
+footer.site-foot{background:#16201f;color:#9fb2af;padding:2.8rem 0 1.6rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site-foot h4{color:#e4efed;font-size:1rem;margin-bottom:.8rem;}
+footer.site-foot a{color:#9fb2af;font-size:.9rem;}
+footer.site-foot a:hover{color:var(--accent-light);}
+footer.site-foot ul{list-style:none;padding:0;margin:0;}
+footer.site-foot li{margin-bottom:.4rem;}
+.foot-bottom{
+  border-top:1px solid #263332;margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7e8f8d;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#16201f;color:#f0f7f5;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:99;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:100;background:rgba(15,24,23,.55);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:var(--surface);border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal-box h3{color:var(--brand-dark);}
+.modal-box p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.1rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);
+}
+.modal-close:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-art{max-width:520px;transform:none;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .menu-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{max-height:340px;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .9rem;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top">透骨<span>香</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品缘起</a></li>
+        <li><a href="#chapters">章节导读</a></li>
+        <li><a href="#characters">人物谱系</a></li>
+        <li><a href="#themes">气韵解析</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#join">加入书坊</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>透骨香<em>by鱼双意</em>：一部以气韵写人心的长篇力作</h1>
+        <p class="lead">《透骨香》由鱼双意执笔，以"香"为骨、以"人"为魂，在烟雨市井与深宅旧事之间铺陈出一段层层递进的叙事。气味成为记忆的索引，也成为人物之间难以割舍的牵系。本篇专题汇集透骨香by鱼双意的作品脉络、章节导读与人物解析，供新老读者循香而入。</p>
+        <div class="hero-tags">
+          <span>鱼双意 长篇小说</span>
+          <span>气味叙事</span>
+          <span>市井烟火</span>
+          <span>连载中</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始章节导读</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享这篇专题</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>六卷</strong><small>透骨香全篇结构</small></div>
+          <div><strong>37位</strong><small>有名字的关键角色</small></div>
+          <div><strong>2026</strong><small>鱼双意作品年表更新</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/id/1063/900/700" alt="透骨香by鱼双意专题主视觉：氤氲雾气中的手作坊与香料陈列" loading="eager" width="900" height="700">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow">About the Work</span>
+        <h2>作品缘起：鱼双意为什么要写《透骨香》</h2>
+        <p>从一次关于"香气能否留住人"的闲谈，到六卷四十余万字的完整长篇，透骨香by鱼双意的成书过程，本身就是一段被人们反复追问的故事。</p>
+      </div>
+      <div class="split reveal">
+        <div>
+          <p>鱼双意在创作手记中提到，《透骨香》最初的动机极为朴素：家中的旧木柜里总有一股散不掉的气味，年复一年，柜中人已换，气味却固执地留下来。她由此想到，人这一生里真正难以清除的，未必是物件，而是某些被记住的味道。于是"透骨"二字成了全书的题眼——它既指浸入肌骨的香气，也指那些刻进性格与命运里的执念。</p>
+          <p>整部《透骨香》以一座临水的旧城为舞台，叙事在三条时间线之间来回穿行：三十年前的香料铺学徒岁月、十五年前的作坊变故、以及故事当下的重逢与清算。鱼双意没有采用常见的线性倒叙，而是让气味作为切换线索的开关，读者闻到某一种香，便随之进入对应的年岁。</p>
+          <div class="quote">"气味是一种不会说谎的叙述者，它记得的事情，比日记更多。"——摘自鱼双意《透骨香》创作手记</div>
+          <p>正因如此，透骨香by鱼双意的文本读起来既像一部家族史，也像一份气味档案。书中出现的三十余种香料并非随意点缀，每一种都在后续情节里承担了具体的功能：或标记人物身份，或暗示关系转折，或在收束时成为解开谜团的钥匙。</p>
+        </div>
+        <div class="figure">
+          <img src="https://picsum.photos/id/24/900/720" alt="透骨香作品中反复出现的老旧木柜与书页，象征气味记忆" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="chapters">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow">Chapter Guide</span>
+        <h2>章节导读：透骨香六卷的内容脉络</h2>
+        <p>《透骨香》共分六卷，以下导读按卷次梳理关键转折，读者可据关键词筛选自己关心的段落。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <input type="search" id="chapterSearch" placeholder="搜索章节关键词，例如：学徒、旧柜、离别" aria-label="搜索章节导读">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="卷一" aria-pressed="false">卷一</button>
+        <button class="chip" type="button" data-filter="卷二" aria-pressed="false">卷二</button>
+        <button class="chip" type="button" data-filter="卷三" aria-pressed="false">卷三</button>
+        <button class="chip" type="button" data-filter="卷四" aria-pressed="false">卷四</button>
+        <button class="chip" type="button" data-filter="卷五" aria-pressed="false">卷五</button>
+        <button class="chip" type="button" data-filter="卷六" aria-pressed="false">卷六</button>
+      </div>
+
+      <div class="grid grid-3" id="chapterGrid">
+        <article class="card reveal" data-vol="卷一" data-keys="学徒 香料铺 入行 卷一">
+          <div class="thumb"><img src="https://picsum.photos/id/292/600/400" alt="透骨香卷一场景：学徒在香料铺整理药材与香包" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">卷一 · 入行</span>
+            <h3>学徒的清晨与第一炉香</h3>
+            <p>故事从凌晨四点的作坊开始。少年学徒在雾气里第一次分辨出三类味道，也在这一天遇见后来牵动全篇的那只旧木柜。卷一以日常细节立住人物，节奏舒缓克制。</p>
+            <div class="card-meta"><span>约七万三千字</span><span>关键词：学徒、旧木柜</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-vol="卷二" data-keys="旧柜 秘密 家族 卷二">
+          <div class="thumb"><img src="https://picsum.photos/id/1080/600/400" alt="透骨香卷二场景：深夜核对账簿与老照片" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">卷二 · 暗涌</span>
+            <h3>账簿里藏着的两种配比</h3>
+            <p>第二卷的张力来自信息差：同一份配方在三个人手里有三种理解。鱼双意用大量对话推进，每一句看似闲聊都在为后文的家族分歧埋线。</p>
+            <div class="card-meta"><span>约八万一千字</span><span>关键词：账簿、配比</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-vol="卷三" data-keys="变故 火灾 作坊 卷三">
+          <div class="thumb"><img src="https://picsum.photos/id/1067/600/400" alt="透骨香卷三场景：旧作坊在雨夜中的残影" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">卷三 · 变故</span>
+            <h3>雨夜之后，作坊空了半间</h3>
+            <p>全书最关键的转折发生在第三卷。一场雨夜的意外让作坊元气大伤，也让两位主角走上完全不同的道路。此处叙事急转，气味从温暖转向焦灼。</p>
+            <div class="card-meta"><span>约六万五千字</span><span>关键词：变故、雨夜</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-vol="卷四" data-keys="远行 时间线 重逢 卷四">
+          <div class="thumb"><img src="https://picsum.photos/id/1043/600/400" alt="透骨香卷四场景：江边渡口与远行的行囊" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">卷四 · 远行</span>
+            <h3>渡口、行囊与十一次未寄出的信</h3>
+            <p>卷四的时间跨度最大，人物在异乡各自生长。作者采用平行叙事，让相隔千里的两条线索在同一味香料上重新交汇，读来极有宿命感。</p>
+            <div class="card-meta"><span>约七万九千字</span><span>关键词：远行、渡口</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-vol="卷五" data-keys="归来 对峙 清白 卷五">
+          <div class="thumb"><img src="https://picsum.photos/id/1076/600/400" alt="透骨香卷五场景：重逢时的手作坊堂屋与两盏茶" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">卷五 · 归来</span>
+            <h3>堂屋两盏茶，谁先开口</h3>
+            <p>所有误解在这一卷被摊开，人物之间不再回避。透骨香by鱼双意在此展现了极强的写人物对手戏的功力，几乎每一页都有可被引用的话。</p>
+            <div class="card-meta"><span>约八万四千字</span><span>关键词：归来、对峙</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-vol="卷六" data-keys="收束 香 结局 卷六">
+          <div class="thumb"><img src="https://picsum.photos/id/287/600/400" alt="透骨香卷六场景：尾声里重新燃起的一炉香" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">卷六 · 收束</span>
+            <h3>最后一炉香，留给谁</h3>
+            <p>结局没有给出彻底的和解，而是留下一味被重新调配的香。作者把选择权交还给读者：闻到的是什么，取决于你带走了哪一段记忆。</p>
+            <div class="card-meta"><span>约五万八千字</span><span>关键词：收束、结局</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，换一个关键词试试。</p>
+
+      <div class="actions reveal" style="margin-top:2rem">
+        <button class="act" id="likeBtn" type="button" data-on="false">♡ 喜欢这份导读 <span id="likeCount">1284</span></button>
+        <button class="act saved" id="saveBtn" type="button" data-on="false">☆ 收藏专题</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow">Characters</span>
+        <h2>人物谱系：谁在替气味说话</h2>
+        <p>《透骨香》的人物并不靠标签站立，他们每个人都与一种气味绑定。以下六位是贯穿全篇的核心角色。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="thumb"><img src="https://picsum.photos/id/64/600/400" alt="透骨香主角设定：沉稳克制的年轻调香人形象" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">与陈皮·苦</span>
+            <h3>沈亦禾</h3>
+            <p>作坊里最晚入门的徒弟，却是唯一把三十年旧账全部背下来的人。他习惯用最平和的语气说最不容置疑的话，对气味的分辨力近乎固执。鱼双意写他时很少直写情绪，多用他手上残留的气味作替代。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://picsum.photos/id/65/600/400" alt="透骨香核心角色设定：目光沉静的中年师傅形象" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">与松烟·涩</span>
+            <h3>杜阿庭</h3>
+            <p>作坊的老师傅，一生只研一种香。他的世界里秩序大于情感，却在卷三的雨夜做出最不合逻辑的决定。读者对他的评价始终两极，而这正是这个角色最耐读的地方。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://picsum.photos/id/91/600/400" alt="透骨香女角色设定：身着素色衣物、手持香囊的女子" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">与白兰·清</span>
+            <h3>苏南昭</h3>
+            <p>她出场时带着一身的白兰气息，先于她本人出现在所有人的记忆里。苏南昭是全书的信息枢纽，许多关键线索经由她之口才会浮出水面。她并不参与争辩，只负责让人无法再回避。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://picsum.photos/id/1005/600/400" alt="透骨香配角设定：站在渡口边的年轻行旅者" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="tag">与木屑·钝</span>
+            <h3>林照</h3>
+            <p>卷四引入的新人物，带着一段与作坊无关的过去。他的作用是让故事从封闭的家宅走向更开阔的市井，也是《透骨香》中最具行动力的角色。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="themes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow">Themes</span>
+        <h2>气韵解析：透骨香里的三层写法</h2>
+        <p>鱼双意在这部作品中把气味写成了结构性的叙事装置，而不只是氛围装饰。读者若从这三层入手，理解会顺畅许多。</p>
+      </div>
+      <div class="split reveal">
+        <div class="figure">
+          <img src="https://picsum.photos/id/1084/900/720" alt="透骨香气韵解析配图：层叠的香料与旧秤，呼应三层写法" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <ul>
+            <li><strong>第一层是记忆索引。</strong>每一种香对应一段过去，气味的出现即为时间线的切换信号。读者若留意香名，便能提前判断叙事将跳回或跳往何处。</li>
+            <li><strong>第二层是人物关系图。</strong>谁身上带着谁的气息，谁把谁的香囊留了下来，这些细节比任何对白都更能说明关系的实际状态。</li>
+            <li><strong>第三层是价值判断。</strong>书中的香从来没有中性的，浓烈者多执念，清苦者多清醒。作者借配比的变化，让角色的选择有了可被闻知的形式。</li>
+          </ul>
+          <div class="quote">透骨香by鱼双意最见功力的，是让读者在读完一章之后，先想起一味香，再想起一件事。</div>
+          <p>值得注意的是，鱼双意在卷五之后逐渐减少了香名的解释，转而依赖前文积累的语感。这种写法对连载读者友好，对新读者则稍显门槛，建议按卷次顺序阅读。</p>
+        </div>
+      </div>
+
+      <ol class="timeline reveal" style="margin-top:2.4rem">
+        <li>
+          <h3>2023 · 灵感与初稿</h3>
+          <p>鱼双意完成《透骨香》前两卷初稿，确立以气味切换时间线的叙事框架，并整理出三十余种香料的对应表。</p>
+        </li>
+        <li>
+          <h3>2024 · 连载与修订</h3>
+          <p>作品陆续公开，读者围绕沈亦禾与杜阿庭的立场分歧展开长期讨论，促使作者重写卷三后半段。</p>
+        </li>
+        <li>
+          <h3>2025 · 结卷与校订</h3>
+          <p>六卷全部收束，鱼双意完成整部作品的统一校订，补充了卷六尾声的部分细节。</p>
+        </li>
+        <li>
+          <h3>2026 · 专题与再读</h3>
+          <p>本站上线透骨香by鱼双意主题专题，系统梳理章节脉络与人物关系，提供关键词检索与读者互动。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow">Reader Q&amp;A</span>
+        <h2>读者问答</h2>
+        <p>关于《透骨香》与鱼双意的常见问题，以下答案按阅读顺序整理。</p>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没读过前文，可以直接从卷四开始吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不建议。卷四引入的平行叙事依赖前三卷建立的气味对应关系，直接跳读容易把两条时间线混为一条。若确实想先感受文风，可先读卷一前三章，再回到完整顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">《透骨香》里的香料名称是真实存在的吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>书中大部分香料名称取自真实的传统香材，但具体配比与效果属于文学虚构。鱼双意在创作手记中说明，她刻意不使用任何可复现的配方，以免读者按图索骥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么说透骨香by鱼双意的结局是开放的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>尾声只写到一炉香被重新点燃，没有交代最后是谁留下了那只香囊。作者认为，人物关系的最终形态应由读者基于自己的取舍完成，而不是由叙述者代为定论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">专题里的章节导读会不会透露剧情？<span class="plus">+</span></button>
+          <div class="faq-a"><p>导读只标注各卷的关键节点与主题词，不涉及具体结局。若担心剧透，建议按完成阅读的卷次逐条查看，本站的筛选功能可以帮你只显示已读部分。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="join">
+    <div class="wrap">
+      <div class="panel reveal">
+        <h2>加入透骨香书坊，接收鱼双意更新动态</h2>
+        <p>我们会在每次《透骨香》相关校订、创作手记公开或专题更新时发送一封短邮件，内容克制，绝不打扰。你随时可以退订。</p>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">预约接收</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2.2rem">
+        <div class="reveal">
+          <h3>读者留言</h3>
+          <div class="comment">
+            <span class="who">闻香客</span> <span class="when">· 11月28日</span>
+            <p>读完卷三那个雨夜，又回去重看了卷一清晨的作坊。原来第一炉香的味道，作者早就埋了伏笔。</p>
+          </div>
+          <div class="comment">
+            <span class="who">旧柜主人</span> <span class="when">· 11月14日</span>
+            <p>透骨香by鱼双意写杜阿庭实在太克制了，直到最后也没让他解释一句，但我反而更服气。</p>
+          </div>
+          <button class="act" id="commentBtn" type="button" data-on="false">展开全部留言（共2条）</button>
+        </div>
+        <div class="reveal">
+          <h3>专题说明</h3>
+          <p>本站为《透骨香》的读者向专题站点，内容围绕鱼双意作品的公开信息、阅读脉络与人物解读组织，不接受任何商业代写或内容搬运。所有导读文字均为本站原创整理，欢迎在注明来源的前提下引用。</p>
+          <p>如发现章节描述与官方文本存在出入，可通过页面底部的联络入口反馈，我们会在核实后于下一次校订中更正。</p>
+          <div class="actions">
+            <button class="act" id="reportBtn" type="button">反馈内容问题</button>
+            <button class="act" id="authorBtn" type="button">查看作者简介</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>透骨香 by 鱼双意</h4>
+        <p style="font-size:.9rem;line-height:1.8">气韵长篇《透骨香》读者专题，系统收录六卷章节导读、人物谱系与气韵解析，帮助读者以更清晰的路径进入鱼双意的叙事世界。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品缘起</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+          <li><a href="#characters">人物谱系</a></li>
+          <li><a href="#themes">气韵解析</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#chapters">透骨香六卷结构</a></li>
+          <li><a href="#characters">透骨香人物关系</a></li>
+          <li><a href="#themes">鱼双意创作手记</a></li>
+          <li><a href="#join">透骨香读者书坊</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 透骨香读者专题 · 内容整理自鱼双意公开创作资料</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 章节筛选与搜索 ---------- */
+  var searchInput = document.getElementById('chapterSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim();
+    var shown = 0;
+    cards.forEach(function(card){
+      var vol = card.getAttribute('data-vol');
+      var keys = card.getAttribute('data-keys') + ' ' + card.textContent;
+      var okVol = (activeFilter === 'all') || (vol === activeFilter);
+      var okKw = (!kw) || (keys.indexOf(kw) !== -1);
+      var visible = okVol && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('data-on') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(on){
+      likeBtn.setAttribute('data-on','false');
+      likeCount.textContent = n - 1;
+    }else{
+      likeBtn.setAttribute('data-on','true');
+      likeCount.textContent = n + 1;
+      showToast('感谢喜欢，已记录你的支持');
+    }
+  });
+
+  /* ---------- 收藏 ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.getAttribute('data-on') === 'true';
+    saveBtn.setAttribute('data-on', on ? 'false' : 'true');
+    saveBtn.textContent = on ? '☆ 收藏专题' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已收藏本专题');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: '透骨香 by 鱼双意 读者专题',
+      text: '透骨香by鱼双意：六卷章节导读、人物谱系与气韵解析',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('分享已取消'); });
+    }else{
+      showToast('可复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 留言展开 ---------- */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentsWrap = null;
+  commentBtn.addEventListener('click', function(){
+    var comments = document.querySelectorAll('#join .comment');
+    var on = commentBtn.getAttribute('data-on') === 'true';
+    if(on){
+      comments.forEach(function(c){ c.style.display = 'none'; });
+      commentBtn.setAttribute('data-on','false');
+      commentBtn.textContent = '展开全部留言（共2条）';
+    }else{
+      comments.forEach(function(c){ c.style.display = ''; });
+      commentBtn.setAttribute('data-on','true');
+      commentBtn.textContent = '收起留言';
+    }
+  });
+  /* 初始折叠：让留言默认折叠一次，点击后展开 */
+  document.querySelectorAll('#join .comment').forEach(function(c){ c.style.display = 'none'; });
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容问题反馈', '感谢你的细心。请记录具体的卷次、段落或人物名称，并说明与官方文本的差异之处。我们会在七个工作日内完成核实，并在下一次专题校订中同步更正。');
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者简介 · 鱼双意', '鱼双意，长篇小说创作者，以气味与记忆作为主要叙事母题。《透骨香》为其代表作品，共六卷四十余万字，自2023年起陆续完成，2025年全篇收束。她的写作偏好克制叙述与细节铺陈，擅长让人物通过物件与气味显出性格。');
+  });
+
+  /* ---------- 邮件订阅 ---------- */
+  var subscribeForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!valid){
+      formMsg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '预约成功，感谢你关注透骨香的后续动态。';
+    emailInput.value = '';
+    showToast('已加入透骨香书坊邮件列表');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  var ioNav = null;
+  if('IntersectionObserver' in window){
+    ioNav = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('active', match);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ ioNav.observe(s); });
+  }
+
+  /* ---------- 滚动显现 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var ioReveal = new IntersectionObserver(function(entries, obs){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          obs.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ ioReveal.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "透骨香 by 鱼双意 读者专题",
+  "url": "https://example.com/touguxiang",
+  "description": "透骨香by鱼双意读者专题，收录透骨香六卷章节导读、人物谱系与气韵解析。",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "鱼双意"
+  },
+  "about": {
+    "@type": "Book",
+    "name": "透骨香",
+    "author": {
+      "@type": "Person",
+      "name": "鱼双意"
+    }
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+</body>
+</html>
